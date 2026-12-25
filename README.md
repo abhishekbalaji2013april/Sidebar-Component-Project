@@ -1,4 +1,9 @@
 
+## Examples
+<img width="1897" height="885" alt="image" src="https://github.com/user-attachments/assets/6335720e-2d11-48a1-9750-effa83801d1e" />
+<img width="1896" height="881" alt="image" src="https://github.com/user-attachments/assets/6d9c6d52-a432-44d3-afce-aa5abd7b3add" />
+<img width="1892" height="887" alt="image" src="https://github.com/user-attachments/assets/cdce833d-a4e8-4fb2-8299-3660a7382aa6" />
+
 ## Sidebar
 
 A responsive, accessible sidebar navigation component with smooth expand/collapse transitions 
