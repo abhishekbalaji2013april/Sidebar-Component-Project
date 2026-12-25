@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+    <div class="sidebar light transition br-7">
+        <div class="sidebar-header light">
+            <img class="logo transition" src="https://www.gstatic.com/marketing-cms/assets/images/d5/dc/cfe9ce8b4425b410b49b7f2dd3f3/g.webp=s96-fcrop64=1,00000000ffffffff-rw" alt="Google Logo" class="logo">
+            <button class="sidebar-toggle transition br-7">
+                <span class="material-symbols-outlined icon">
+                    chevron_left
+                </span>
+            </button>
+        </div>
+
+        <ul class="sidebar-content light">
+            <li class="sidebar-tab transition br-7 active">
+                <span class="material-symbols-outlined icon">
+                    home
+                </span>
+                <span class="text transition">Home</span>
+            </li>
+            <li class="sidebar-tab transition br-7">
+                <span class="material-symbols-outlined icon">
+                    person
+                </span>
+                <span class="text transition">Profile</span>
+            </li>
+            <li class="sidebar-tab transition br-7">
+                <span class="material-symbols-outlined icon">
+                    settings
+                </span>
+                <span class="text transition">Settings</span>
+            </li>
+            <li class="sidebar-tab transition br-7">
+                <span class="material-symbols-outlined icon">
+                    logout
+                </span>
+                <span class="text transition">Logout</span>
+            </li>
+            <li class="sidebar-tab transition br-7">
+                <span class="material-symbols-outlined icon">
+                    login
+                </span>
+                <span class="text transition">Login</span>
+            </li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <button class="theme-toggle transition br-7">
+                <span class="material-symbols-outlined icon">
+                    dark_mode
+                </span>
+            </button>
+        </div>
+
+    </div>
+    <div class="main-content br-7">
+        <div id="Home" class="content shown">
+            <h1>Home</h1>
+            <p>This is the home content.</p>
+        </div>
+        <div id="Profile" class="content">
+            <h1>Profile</h1>
+            <p>This is the profile content.</p>
+        </div>
+        <div id="Settings" class="content">
+            <h1>Settings</h1>
+            <p>This is the settings content.</p>
+        </div>
+        <div id="Logout" class="content">
+            <h1>Logout</h1>
+            <p>This is the logout content.</p>
+        </div>
+        <div id="Login" class="content">
+            <h1>Login</h1>
+            <p>This is the login content.</p>
+        </div>
+        
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
